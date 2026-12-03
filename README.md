@@ -18,12 +18,8 @@ Open-source, clean-room parametric 3D CAD application in pure Rust, served as a 
 | **Source** | [https://github.com/tangency-labs/solidcraft](https://github.com/tangency-labs/solidcraft) |
 | **Website** | [https://solidcraft.io](https://solidcraft.io) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -101,6 +97,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **SolidCraft** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install solidcraft
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -145,6 +149,11 @@ Open `http://<server>:8093` from another machine (the server's own browser can't
 | Port | Protocol | Description |
 |------|----------|-------------|
 | `80` | TCP | Web UI (the CAD modeler runs in the browser; files open and save on the visitor's device) |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` | **Upstream Binary**. Built from official release. | Most users — recommended. |
 
 **Architectures:** amd64, aarch64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
