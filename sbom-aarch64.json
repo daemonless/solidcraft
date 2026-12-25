@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-25T00:32:37Z",
+  "generated": "2026-12-25T19:44:48Z",
   "image": "solidcraft",
   "tags": {
     "latest-aarch64": {
-      "app_version": "0.72.0",
+      "app_version": "0.72.1",
       "arch": "aarch64",
-      "generated": "2026-12-25T00:31:39Z",
+      "generated": "2026-12-25T19:43:49Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -273,7 +273,7 @@
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.9_1,3"
+            "version": "1.30.9_2,3"
           },
           {
             "licenses": [
@@ -287,7 +287,7 @@
               "BSD3CLAUSE"
             ],
             "name": "pcre2",
-            "version": "10.49_1"
+            "version": "10.50"
           },
           {
             "licenses": [
