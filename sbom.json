@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-26T22:58:39Z",
+  "generated": "2026-12-27T23:09:57Z",
   "image": "solidcraft",
   "tags": {
     "latest-amd64": {
-      "app_version": "0.74.0",
+      "app_version": "0.75.0",
       "arch": "amd64",
-      "generated": "2026-12-26T22:55:24Z",
+      "generated": "2026-12-27T23:09:02Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
