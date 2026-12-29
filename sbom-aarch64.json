@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-29T21:24:16Z",
+  "generated": "2026-12-29T22:55:02Z",
   "image": "solidcraft",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.77.0",
       "arch": "aarch64",
-      "generated": "2026-12-29T21:22:27Z",
+      "generated": "2026-12-29T22:53:59Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -294,7 +294,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg-slim",
-            "version": "0.1.4"
+            "version": "0.1.5"
           }
         ],
         "go": [],
