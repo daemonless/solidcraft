@@ -3,7 +3,7 @@ name: solidcraft
 x-daemonless:
   title: "SolidCraft"
   icon: ":material-cube-outline:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "Open-source, clean-room parametric 3D CAD application in pure Rust, served as a WebAssembly web app on FreeBSD."
   upstream_url: "https://github.com/tangency-labs/solidcraft"
   web_url: "https://solidcraft.io"
